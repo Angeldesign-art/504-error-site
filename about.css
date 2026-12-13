@@ -407,3 +407,6 @@ html{scroll-behavior:smooth}
  .process>.process-row>img{left:9%!important;width:42px!important;height:130px!important}
  .process>.row-three>img{width:38px!important;height:164px!important}
 }
+
+/* User-requested micro-adjustment: move the complete GPT content block down 3px. */
+.process>.row-two>div{top:535px!important}
